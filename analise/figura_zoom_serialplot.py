@@ -3,7 +3,7 @@ Zoom nas amostras do degrau de PWM gravado com o SerialPlot (dados/uso22_degrau_
 Colunas do CSV exportado: tempo (ms), setpoint, posicao (cm), PWM (%).
 Gera relatorio/figuras/fig_serialplot_zoom.png: (a) ensaio inteiro, com a regiao ampliada marcada;
 (b) a transicao amostra por amostra.
-Uso: python sim/figura_zoom_serialplot.py
+Uso: python analise/figura_zoom_serialplot.py
 """
 import matplotlib
 matplotlib.use("Agg")

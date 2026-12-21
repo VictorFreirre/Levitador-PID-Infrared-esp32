@@ -2,7 +2,7 @@
 Figuras e numeros do relatorio final (20/11/2026). Gera tudo em relatorio/figuras/ e imprime as metricas.
 Usa: dados/uso21_id_degraus075.csv (identificacao), dados/uso21_relatorio.csv (degrau classico + malha fechada),
      dados/uso17_modos.csv (camadas do controle), dados/uso9_base_sem_papel.csv e uso9_papel_ganho3_ueqi.csv (papel).
-Uso: python sim/figuras_relatorio.py
+Uso: python analise/figuras_relatorio.py
 """
 import os
 

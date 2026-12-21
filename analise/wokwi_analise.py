@@ -2,7 +2,7 @@
 Analise da simulacao no Wokwi (versao 2, 21/11/2026): dados/uso23_wokwi_v2.csv, gravado do monitor serial do Wokwi.
 Gera relatorio/figuras/fig_wokwi_v2.png e imprime as metricas com as mesmas definicoes do ensaio de bancada
 (sobressinal com media movel de 1 s nos 10 s seguintes a 1a chegada; erro de regime = media dos ultimos 15 s).
-Uso: python sim/wokwi_analise.py
+Uso: python analise/wokwi_analise.py
 """
 import matplotlib
 matplotlib.use("Agg")

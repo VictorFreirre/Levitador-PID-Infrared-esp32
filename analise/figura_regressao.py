@@ -1,7 +1,7 @@
 """
 Grafico da calibracao do VL53L0X: distancia medida pelo sensor x distancia real (fita metrica) e o polinomio de 3o grau.
 Mesmos dados da tabela de calibracao do relatorio. Gera relatorio/figuras/regressao.png.
-Uso: python sim/figura_regressao.py
+Uso: python analise/figura_regressao.py
 """
 import matplotlib
 matplotlib.use("Agg")

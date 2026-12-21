@@ -3,7 +3,7 @@ Figuras da simulacao do escoamento com o DISCO (28,89 g) e da compatibilidade co
   relatorio/figuras/fig_cfd_forca_velocidade.png  (forca x velocidade, ajuste F = a v^n e equilibrio)
   relatorio/figuras/fig_blower_curva_pq.png        (curva P-Q do blower x perda de pressao no disco)
 As versoes antigas usavam um peso desatualizado (0,204 N); aqui o peso e o do disco de 28,89 g (0,283 N), como no texto.
-Uso: python sim/figura_cfd_disco.py
+Uso: python analise/figura_cfd_disco.py
 """
 import matplotlib
 matplotlib.use("Agg")

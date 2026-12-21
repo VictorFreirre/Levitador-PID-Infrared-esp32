@@ -2,7 +2,7 @@
 Figura da comparacao sem e com o papel furado (11/11/2026): posicao do carretel em regime com a referencia em 22 cm.
 Dados: dados/uso9_base_sem_papel.csv e dados/uso9_papel_ganho3_ueqi.csv (t_ms, sp_cm, alt_cm, pwm_pct).
 Gera relatorio/figuras/fig_papel.png.
-Uso: python sim/figura_papel.py
+Uso: python analise/figura_papel.py
 """
 import matplotlib
 matplotlib.use("Agg")

@@ -1,7 +1,7 @@
 """
 Figura e ajuste das simulacoes do carretel v1 no SimScale (21/11/2026, projeto "PID control", rodadas 4-6).
 Gera relatorio/figuras/fig_cfd_carretel.png e imprime o ajuste F = a v^n e o equilibrio.
-Uso: python sim/figura_cfd_carretel.py
+Uso: python simulacao/cfd/figura_cfd_carretel.py
 """
 import matplotlib
 matplotlib.use("Agg")

@@ -6,7 +6,7 @@ em cm por % de PWM. Ajusta:
    B)  K e^(-theta s) / ( s (tau1 s + 1)(tau2 s + 1) )
 A media de degraus +d e -d cancela a velocidade inicial (perturbacao) e mostra quanto do atraso e TEMPO MORTO de verdade
 (nao da para compensar) e quanto e constante de tempo (da para compensar com avanco / estimador).
-Uso: python identificar_degraus.py saida.png dados/a.csv [dados/b.csv ...]
+Uso: python analise/identificar_degraus.py saida.png dados/a.csv [dados/b.csv ...]
 """
 import sys
 

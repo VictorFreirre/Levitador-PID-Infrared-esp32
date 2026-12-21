@@ -5,7 +5,7 @@ Sobressinal das respostas em malha fechada com tres definicoes (20/11/2026):
   B) maior passagem nos 10 s apos a 1a chegada (posicao bruta);
   C) igual a B, com a posicao suavizada por media movel de 1 s (separa o pico da flutuacao rapida de regime).
 Erro de regime: media dos ultimos 15 s do trecho.
-Uso: python sim/sobressinal.py arquivo.csv [arquivo2.csv ...]   (colunas t_ms,setpoint,posicao,pwm[,...])
+Uso: python analise/sobressinal.py arquivo.csv [arquivo2.csv ...]   (colunas t_ms,setpoint,posicao,pwm[,...])
 """
 import sys
 

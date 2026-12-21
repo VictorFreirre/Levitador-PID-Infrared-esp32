@@ -2,7 +2,7 @@
 Ensaios do relatorio final (20/11/2026), carretel v1 + papel, firmware levitador_uso_ble (modo 7):
   (a) degrau classico de PWM em malha aberta a partir de um PWM baixo (blower girando, carretel parado no fundo);
   (d) malha fechada em 30% e 70% da faixa 2-46 cm (= 15 e 33 cm): partidas do repouso e trocas entre os dois.
-Uso: python sim/ensaio_relatorio.py COM4 dados/uso21_relatorio.csv [udeg_baixo=38] [udeg_alto=45]
+Uso: python analise/ensaio_relatorio.py COM4 dados/uso21_relatorio.csv [udeg_baixo=38] [udeg_alto=45]
 CSV: t_ms,setpoint,posicao,pwm,fase   (fase = rotulo do trecho do roteiro)
 No fim (ou em erro/Ctrl+C): setpoint 0 (blower desligado).
 """

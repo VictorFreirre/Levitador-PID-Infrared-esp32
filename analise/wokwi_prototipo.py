@@ -1,9 +1,9 @@
 """
-Prototipo em Python da simulacao do Wokwi (mesma planta e mesma lei de controle do sketch simulacao_wokwi_v2.ino),
+Prototipo em Python da simulacao do Wokwi (mesma planta e mesma lei de controle do sketch simulacao/wokwi_v2/levitador_wokwi_v2.ino),
 para ajustar o modelo antes de rodar no Wokwi.
 Planta: PWM -> atraso puro (0,48 s) -> rotor do blower (1a ordem, 1,5 s) -> velocidade do ar na entrada ->
 forca do SimScale F = a (v_ar - v_carretel)^n sobre o carretel (10,14 g) -> posicao. Sensor a cada 30,8 ms com ruido.
-Uso: python sim/wokwi_prototipo.py [K_ar_m_s_por_pct] [sigma_pert_pct]
+Uso: python analise/wokwi_prototipo.py [K_ar_m_s_por_pct] [sigma_pert_pct]
 """
 import sys
 

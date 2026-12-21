@@ -61,7 +61,7 @@ A régua é impressa **deitada**, em 2 pedaços (294 e 306 mm) na diagonal da me
 | `regua_N_corpo.stl` + `regua_N_marcas.stl` | As mesmas peças em STL. Importe os dois **juntos**, responda "sim" para carregar como um objeto com várias partes e escolha branco para o corpo e amarelo para as marcas. |
 | `regua_base.stl` | Sapata, impressa em pé, numa cor só (azul na montagem), com a abertura para cima. |
 
-Use camada de 0,2 mm e nenhum suporte. As peças já vêm giradas 45° e centradas na mesa. `levitador/ferramentas/stl_para_3mf.py` gera os 3MF a partir dos STLs.
+Use camada de 0,2 mm e nenhum suporte. As peças já vêm giradas 45° e centradas na mesa. `ferramentas/stl_para_3mf.py` gera os 3MF a partir dos STLs.
 
 ## `logo/`: logo do Ramo Estudantil IEEE UFPR
 

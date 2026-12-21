@@ -1,7 +1,7 @@
 """
 Erro do VL53L0X antes e depois da calibracao (mesmos 10 pontos da tabela de calibracao do relatorio).
 Erro = distancia informada - distancia real (fita metrica). Gera relatorio/figuras/fig_calibracao_erro.png.
-Uso: python sim/figura_calibracao_erro.py
+Uso: python analise/figura_calibracao_erro.py
 """
 import matplotlib
 matplotlib.use("Agg")

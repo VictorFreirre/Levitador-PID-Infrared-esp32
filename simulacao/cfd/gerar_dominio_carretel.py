@@ -4,12 +4,12 @@ Gera o volume de ar (dominio de CFD) do tubo com o carretel v1 no meio, em STL A
 As normais apontam para FORA do volume de ar (no carretel, para dentro do carretel). Unidades: mm.
 Carretel v1 (bolinha/carretel.scad): discos de 44,6 mm x 2 mm, vao de 30 mm, eixo de 10 mm (o furo interno do eixo e fechado
 e nao entra no escoamento). Chanfro de 0,6 mm da borda ignorado.
-Uso: python sim/gerar_dominio_carretel.py saida.stl [z_centro_mm=150] [desloc_lateral_mm=0]
+Uso: python simulacao/cfd/gerar_dominio_carretel.py saida.stl [z_centro_mm=150] [desloc_lateral_mm=0]
 """
 import math
 import sys
 
-saida = sys.argv[1] if len(sys.argv) > 1 else "sim/dominio_carretel.stl"
+saida = sys.argv[1] if len(sys.argv) > 1 else "simulacao/cfd/dominio_carretel.stl"
 ZC = float(sys.argv[2]) if len(sys.argv) > 2 else 150.0
 DX = float(sys.argv[3]) if len(sys.argv) > 3 else 0.0
 

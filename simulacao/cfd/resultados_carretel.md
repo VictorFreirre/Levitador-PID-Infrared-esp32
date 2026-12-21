@@ -10,4 +10,4 @@ Malha 1 (3,5 M células), k-omega SST, regime permanente, 1000 iterações. Méd
 
 Ajuste: F = 0,921·v^1,746 (desvio máx. 1,6 %). Peso 0,0995 N (10,14 g).
 Equilíbrio: v = 0,279 m/s, Q = 0,464 L/s (27,9 L/min), Δp = 62 Pa (peso/área do disco = 63,7 Pa).
-Figura e ajuste: `python sim/figura_cfd_carretel.py` → relatorio/figuras/fig_cfd_carretel.png.
+Figura e ajuste: `python simulacao/cfd/figura_cfd_carretel.py` → relatorio/figuras/fig_cfd_carretel.png.

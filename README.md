@@ -11,11 +11,10 @@ Autores: Matheus Freitas dos Santos e Victor Lima Freire.
 | Pasta | Conteúdo |
 |---|---|
 | `firmware/levitador_uso_ble/` | Programa final do ESP32-C3, usado em todos os ensaios (modos 1 a 7, do P ao controle completo). Abrir na Arduino IDE. |
-| `simulacao_wokwi/levitador_wokwi_v2/` | Simulação no Wokwi com o carretel, o *blower* identificado na bancada e o mesmo controle do firmware. Para rodar: novo projeto ESP32-C3 em wokwi.com, colar o `.ino` e iniciar; a saída serial é CSV. |
-| `simulacao_wokwi/levitador_wokwi/` | Primeira versão da simulação no Wokwi (disco e PID simples), feita antes da montagem. |
-| `calibracao/` | Regressão polinomial de 3º grau usada na calibração do sensor. |
-| `analise/` | Scripts em Python para gravar ensaios pela serial e gerar as métricas e as figuras do relatório. |
-| `simscale/` | Geração da geometria do domínio de CFD (tubo com o carretel), resultados do SimScale e ajuste da força em função da velocidade do ar. |
+| `simulacao/wokwi_v2/` | Simulação no Wokwi com o carretel, o *blower* identificado na bancada e o mesmo controle do firmware. Para rodar: novo projeto ESP32-C3 em wokwi.com, colar o `.ino` e iniciar; a saída serial é CSV. |
+| `simulacao/wokwi_v1/` | Primeira versão da simulação no Wokwi (disco e PID simples), feita antes da montagem. |
+| `simulacao/cfd/` | Geração da geometria do domínio de CFD (tubo com o carretel), resultados do SimScale e ajuste da força em função da velocidade do ar. |
+| `analise/` | Scripts em Python para gravar ensaios pela serial, gerar as métricas e as figuras do relatório, e a regressão polinomial de calibração do sensor. |
 | `cad/` | Modelos 3D prontos para imprimir (STL e 3MF): estrutura completa do levitador (case do blower, bocal, grade, suporte do sensor, eletroduto, régua, pinos), o logo do Ramo Estudantil IEEE UFPR e o carretel. Veja `cad/README.md`. |
 | `dados/` | CSVs dos ensaios usados no relatório (colunas: tempo em ms, referência, posição em cm, PWM em %). |
 

@@ -2,8 +2,8 @@
 Grava a serial do levitador num CSV (o Serial Monitor da Arduino IDE precisa estar FECHADO).
 
 Uso:
-  python gravar_serial.py COM4 60 dados/teste1.csv            -> so grava 60 s
-  python gravar_serial.py COM4 60 dados/teste1.csv "kd 0.03"  -> manda comandos no inicio e grava
+  python analise/gravar_serial.py COM4 60 dados/teste1.csv            -> so grava 60 s
+  python analise/gravar_serial.py COM4 60 dados/teste1.csv "kd 0.03"  -> manda comandos no inicio e grava
 
 Liga "csv 1" no inicio (linhas com tempo) e "csv 0" no fim. Nao reseta a placa (DTR/RTS desligados).
 """
