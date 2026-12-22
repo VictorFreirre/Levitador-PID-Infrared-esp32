@@ -4,15 +4,26 @@ Gera a tampa do suporte do sensor (FreeCAD).
 
 Reconstrucao a partir do STL original (cad/levitador/stl/tampa_sensor.stl),
 versao LISA (a decisao do projeto foi nao modelar a gravacao em estrela do
-logo nem a borda serrilhada do STL original):
+logo no fundo nem a borda serrilhada/knurl da borda):
 
-  - borda flare: cone r 26,9 (z 0) -> 27,55 (z 0,6) + cilindro 27,55 ate
-    z 0,8;
-  - disco: r 27,42 de z 0,8 a 2,9;
-  - saia: tubo interno r 22,95 (z 2,9 a 5,8), externo r 24,95 ate z 4,95
+  - flare: cone r 26,95 (z 0) -> 27,55 (z 0,6);
+  - parede externa continua r 27,55 de z 0,6 a 3,0 (topo do disco);
+    no original a borda e serrilhada (cristas 27,55 / corpo ~27,42) e o
+    fundo tem gravacao em estrela ate ~z 0,9 -- ambas omitidas de proposito;
+  - saia: tubo interno r 22,95 (z 3,0 a 5,8), externo r 24,95 ate z 5,0
     e cone de afunilamento ate r 24,15 no topo (z 5,8);
-  - 3 nervuras radiais de grip (105/225/345 graus), z 4,0..5,7, r ate 26,0:
-    apertam a parede interna do copo do suporte (r 25,15).
+  - 3 nervuras radiais de grip (105/225/345 graus): estagio 1 r 26,1 de
+    z 4,2 a 5,3; estagio 2 afinando de 26,1 ate 25,7 entre z 5,3 e 5,75
+    (termino da nervura) -- apertam a parede interna do copo do suporte
+    (r 25,15).
+
+Verificacao vs STL original (7570,9 mm3): modelo liso 7934,8 mm3 (+4,8%),
+diferenca toda explicada pela gravacao em estrela e pelo knurl (~360 mm3
+removidos no original, nao modelados). Secoes da saia/nervuras batem
+(z 3,1: 300,6 vs 301,0; z 4,5: 312,7 vs 311,6; z 5,5: 238,9 vs 238,4;
+z 5,7: 207,1 vs 205,2) e o perfil do tubo e exato (z 5,3-5,8). Secoes do
+disco (z < 3,0) sao ~0,8% maiores (corpo do knurl 27,42 vs cristas 27,55)
+e muito maiores em z < 0,9 (sem a gravacao) -- esperado.
 
 Uso (headless):
     freecadcmd.exe gerar_tampa_sensor.py
@@ -29,46 +40,61 @@ V = FreeCAD.Vector
 # ----------------------------- Parametros (mm) -----------------------------
 P = {
     "h": 5.8,
-    "r_borda0": 26.9,     # raio do flare na base
-    "r_borda": 27.55,     # raio maximo do flare
-    "z_flare": 0.6,       # fim do flare
-    "z_disc0": 0.8,       # fim da borda / comeo do disco
-    "r_disc": 27.42,
-    "z_saia": 2.9,        # disco -> saia
+    "r_borda0": 26.95,    # raio do flare na base
+    "r_borda": 27.55,     # raio maximo do flare = parede continua
+    "z_flare": 0.6,       # fim do flare / inicio da parede reta
+    "z_saia": 3.0,        # topo do disco / comeco da saia
     "r_saia_in": 22.95,
     "r_saia": 24.95,
-    "z_cone": 4.95,       # comeca o afunilamento externo
+    "z_cone": 5.0,        # comeca o afunilamento externo
     "r_saia_top": 24.15,
     "nerv_ang": [105.0, 225.0, 345.0],
-    "r_nerv": 26.0,
-    "larg_nerv": 3.4,
-    "z_nerv0": 4.0,
-    "z_nerv1": 5.7,
+    "larg_nerv": 3.2,
+    "z_nerv0": 4.2,
+    "r_nerv": 26.1,       # estagio 1 (constante)
+    "z_nerv1": 5.3,       # fim do estagio 1 / comeco do afinamento
+    "r_nerv2": 25.7,      # raio da nervura no topo
+    "z_nerv2": 5.75,      # topo da nervura
 }
 
 
+def _ret_wire(p, r_ext, z):
+    """Retangulo da seccao da nervura (embutida 1 mm na saia)."""
+    r_in = p["r_saia"] - 1.0
+    h = p["larg_nerv"] / 2
+    return Part.makePolygon([V(r_in, -h, z), V(r_ext, -h, z),
+                             V(r_ext, h, z), V(r_in, h, z), V(r_in, -h, z)])
+
+
+def _nervura(p, a):
+    """Nervura radial de grip: estagio 1 constante + estagio 2 afinando."""
+    corpo = Part.makeBox(p["r_nerv"] - p["r_saia"] + 1.0,
+                         p["larg_nerv"], p["z_nerv1"] - p["z_nerv0"],
+                         V(p["r_saia"] - 1.0, -p["larg_nerv"] / 2,
+                           p["z_nerv0"]))
+    topo = Part.makeLoft([_ret_wire(p, p["r_nerv"], p["z_nerv1"]),
+                          _ret_wire(p, p["r_nerv2"], p["z_nerv2"])], True)
+    nerv = corpo.fuse(topo)
+    nerv.rotate(V(0, 0, 0), V(0, 0, 1), a)
+    return nerv
+
+
 def tampa(p):
+    # flare + parede externa continua (sem degrau; knurl nao modelado)
     shape = Part.makeCone(p["r_borda0"], p["r_borda"], p["z_flare"])
     shape = shape.fuse(Part.makeCylinder(p["r_borda"],
-                                         p["z_disc0"] - p["z_flare"],
+                                         p["z_saia"] - p["z_flare"],
                                          V(0, 0, p["z_flare"])))
-    shape = shape.fuse(Part.makeCylinder(p["r_disc"],
-                                         p["z_saia"] - p["z_disc0"],
-                                         V(0, 0, p["z_disc0"])))
+    # saia: tubo + cone de afunilamento do topo
     shape = shape.fuse(Part.makeCylinder(p["r_saia"],
                                          p["z_cone"] - p["z_saia"],
                                          V(0, 0, p["z_saia"])))
     shape = shape.fuse(Part.makeCone(p["r_saia"], p["r_saia_top"],
                                      p["h"] - p["z_cone"],
                                      V(0, 0, p["z_cone"])))
-    # nervuras de grip
+    # nervuras de grip (estagio constante + topo afinado)
     for a in p["nerv_ang"]:
-        nerv = Part.makeBox(p["r_nerv"] - p["r_saia"] + 1.0,
-                            p["larg_nerv"], p["z_nerv1"] - p["z_nerv0"],
-                            V(p["r_saia"] - 1.0, -p["larg_nerv"] / 2,
-                              p["z_nerv0"]))
-        nerv.rotate(V(0, 0, 0), V(0, 0, 1), a)
-        shape = shape.fuse(nerv)
+        shape = shape.fuse(_nervura(p, a))
     # furo interno da saia
     shape = shape.cut(Part.makeCylinder(p["r_saia_in"],
                                         p["h"] - p["z_saia"] + 0.5,

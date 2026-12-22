@@ -27,6 +27,7 @@ medidas de verificação no console).
 | `gerar_corpo.py` | `cad/levitador/stl/corpo.FCStd` | corpo do levitador: tubo 100×100×130, janela frontal 99,5×99,5 (z 12,15–112,15), colunas r 6,8 embutidas na parede, furo Ø16 para o bocal, base para a grade 108×108×1,6. |
 | `gerar_grade.py` | `cad/levitador/stl/grade.FCStd` | grade de proteção da janela: rebaixo 108×108×1,6 + placa 99,5×99,5×4 com 264 furos hexagonais (R 3) recortados no campo de 88×88. |
 | `gerar_suporte_sensor.py` | `cad/levitador/stl/suporte_sensor.FCStd` | suporte do sensor VL53L0X: copo Ø55,1×59,8, encaixe Ø50×20, 6 janelas com nervuras, piso com furos escalonados para M3, abertura em U e topo com rebaixos. |
+| `gerar_tampa_sensor.py` | `cad/levitador/stl/tampa_sensor.FCStd` | tampa do suporte do sensor: disco Ø55,1×3, com flare na base, saia tubular (Ø49,9 ext./Ø45,9 int.) e 3 nervuras de grip. Versão **lisa** — a gravação em estrela do logo e a borda serrilhada (knurl) do STL original não são modeladas, de propósito. |
 
 ## Validação
 
@@ -34,4 +35,6 @@ Cada peça gerada foi comparada com o STL original impresso (bounding box,
 perfil de raios por nível de Z e volume). Exemplos: carretel 7731,7 mm³
 original vs 7719,6 mm³ do modelo; corpo 243598,6 vs 243610,6 mm³ (0,015%);
 grade 20586,5 vs 20585,7 mm³ (0,004%); suporte_sensor 33783,1 vs 33818,2 mm³
-(0,1%) — diferenças só de tesselação da malha.
+(0,1%) — diferenças só de tesselação da malha. A tampa_sensor fica 4,8% acima
+(7570,9 → 7934,8 mm³) porque a gravação em estrela e o knurl do original não
+são modelados (decisão "tudo liso"); as seções da saia e das nervuras batem.
