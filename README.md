@@ -4,7 +4,7 @@ Códigos e dados do projeto da disciplina de Instrumentação Eletrônica (TE331
 
 O controle final combina PID, preditor de Smith, *feedforward* de equilíbrio e de trajetória, *overdrive* e *reset* do integrador. Em malha fechada, nas referências de 15 e 33 cm (30% e 70% da faixa), o erro de regime ficou abaixo de 0,31% da faixa e o sobressinal entre 1,8% e 7,0%.
 
-Autores: Matheus Freitas dos Santos e Victor Lima Freire.
+Autor: Victor Lima Freire.
 
 ## Estrutura
 
