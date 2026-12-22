@@ -4,8 +4,8 @@ Todas as peças impressas do levitador, prontas para imprimir.
 
 Além dos STLs, a pasta [`scripts/`](scripts/) traz os **modelos paramétricos
 em FreeCAD** (`.FCStd`) das peças e os scripts Python que os geram — carretel,
-pino, clipe, tampa do case, bocal, corpo e grade — todos verificados contra os
-STLs originais (volume e contornos).
+pino, clipe, tampa do case, bocal, corpo, grade, suporte do sensor e tampa do
+sensor — todos verificados contra os STLs originais (volume e contornos).
 
 ![Montagem completa](levitador/montagem.png)
 
@@ -84,3 +84,11 @@ Dois discos ligados por um eixo oco. Funciona como pistão, e o disco de cima é
 | Arquivo | Versão |
 |---|---|
 | `carretel.stl` | v1: usado nos ensaios do relatório e nas simulações de CFD |
+
+## Licença
+
+Os arquivos de design desta pasta (STL, 3MF e `.FCStd`) são licenciados sob a
+CERN-OHL-P v2 (permissiva), veja [`LICENSES/CERN-OHL-P-v2.txt`](../LICENSES/CERN-OHL-P-v2.txt)
+na raiz do repositório. As peças decorativas com o logo do Ramo Estudantil IEEE
+UFPR (`logo/`, `regua_a1/`, tampas coloridas do sensor) não fazem parte do
+design aberto — o logo é marca da Estudância.

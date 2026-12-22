@@ -17,6 +17,7 @@ Autor: Victor Lima Freire.
 | `analise/` | Scripts em Python para gravar ensaios pela serial, gerar as métricas e as figuras do relatório, e a regressão polinomial de calibração do sensor. |
 | `cad/` | Modelos 3D do levitador: STL/3MF prontos para imprimir (case do blower e sua tampa, bocal, grade, suporte do sensor e tampa, eletroduto, régua, pinos e clipes, logo do Ramo Estudantil IEEE UFPR, carretel) **e os modelos paramétricos em FreeCAD (`.FCStd`), com os scripts que os geram em `cad/scripts/`**. Veja `cad/README.md`. |
 | `dados/` | CSVs dos ensaios usados no relatório (colunas: tempo em ms, referência, posição em cm, PWM em %). |
+| `docs/` | Lista de materiais (BOM), guia de montagem e esquemático. |
 
 ## Comandos do firmware (Serial Monitor, 115200 baud)
 
@@ -39,6 +40,18 @@ python analise/figuras_relatorio.py
 python analise/figura_zoom_serialplot.py
 ```
 
-## Licença
+## Licenças
 
-MIT (veja `LICENSE`). Parte do código foi desenvolvida com auxílio do Claude Code (Anthropic).
+O repositório tem três licenças, cada uma cobrindo um conteúdo:
+
+| Conteúdo | Licença | Texto |
+|---|---|---|
+| Software (`firmware/`, `simulacao/`, `analise/`) | MIT | [`LICENSE`](LICENSE) |
+| Design de hardware (`cad/`: STL/3MF e modelos FreeCAD) | CERN-OHL-P v2 (permissiva) | [`LICENSES/CERN-OHL-P-v2.txt`](LICENSES/CERN-OHL-P-v2.txt) |
+| Documentação (READMEs, guia de montagem, BOM, imagens) | CC BY 4.0 | [`LICENSES/CC-BY-4.0.txt`](LICENSES/CC-BY-4.0.txt) |
+
+A CERN-OHL-P v2 é permissiva: o design de hardware pode ser usado, modificado e distribuído, com ou sem fins comerciais, mantidos os avisos de direitos autorais e a licença. A documentação pode ser compartilhada e adaptada com crédito ao autor.
+
+As peças com o logo do Ramo Estudantil IEEE UFPR (`cad/logo/`, `tampa_sensor_amarelo/branco.stl`, `tampa_sensor.3mf`, `regua_a1/`) são decorativas e ficam de fora: o logo é marca da Estudância, e os arquivos paramétricos (`cad/scripts/`) cobrem apenas as peças funcionais do levitador.
+
+Parte do código foi desenvolvida com auxílio do Claude Code (Anthropic).
