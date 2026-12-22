@@ -1,5 +1,7 @@
+# backups do FreeCAD
+*.FCBak
+*.FCStd1
+
+# Python
 __pycache__/
 *.pyc
-relatorio/
-.vscode/
-*.scad
