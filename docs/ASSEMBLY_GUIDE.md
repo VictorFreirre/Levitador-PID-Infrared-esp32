@@ -4,6 +4,8 @@ How to assemble the levitator, from printed parts to a flying spool.
 See [`BOM.md`](BOM.md) for the parts list. Portuguese version of the project
 documentation: [README.pt-BR.md](../README.pt-BR.md).
 
+![Assembled levitator](media/levitador_em_voo.jpg)
+
 ## 1. Printing
 
 - Layer height 0.2 mm, no supports, for all parts.
@@ -93,5 +95,8 @@ full list is in the `.ino` header.
   sticks to the rectifier; the firmware ramps the PWM until it releases
   (takeoff). In closed loop the steady-state error stays below 0.31% of the
   range; record runs with `csv 1`.
-- **Safety**: the blower is cut if the spool comes within 50 mm of the sensor
-  or if the sensor stops answering (watchdog).
+- **Safety**: the blower is cut if the spool comes within 50 mm of the sensor;
+  control resumes once it has fallen below 200 mm. If the sensor stops answering
+  for 300 ms, the PWM drops to 90% of the equilibrium value and the spool comes
+  down slowly. A task watchdog restarts the firmware if the program itself locks
+  up.

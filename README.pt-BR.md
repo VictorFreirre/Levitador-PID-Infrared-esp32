@@ -4,6 +4,10 @@ Códigos e dados do projeto da disciplina de Instrumentação Eletrônica (TE331
 
 O controle final combina PID, preditor de Smith, *feedforward* de equilíbrio e de trajetória, *overdrive* e *reset* do integrador. Em malha fechada, nas referências de 15 e 33 cm (30% e 70% da faixa), o erro de regime ficou abaixo de 0,31% da faixa e o sobressinal entre 1,8% e 7,0%.
 
+![Levitador em voo](docs/media/levitador_em_voo.jpg)
+
+[Assista ao vídeo](docs/media/levitador_em_voo.mp4) dele levitando.
+
 Autores: Victor Lima Freire e Matheus Freitas dos Santos (Engenharia Elétrica, UFPR). O programa do ESP32-C3, as simulações e os scripts de análise foram desenvolvidos com auxílio do Claude Code (Anthropic).
 
 English version: [README.md](README.md).
@@ -19,7 +23,7 @@ English version: [README.md](README.md).
 | `analise/` | Scripts em Python para gravar ensaios pela serial, gerar as métricas e as figuras do relatório, e a regressão polinomial de calibração do sensor. |
 | `cad/` | Modelos 3D do levitador: STL/3MF prontos para imprimir (case do blower e sua tampa, bocal, grade, suporte do sensor e tampa, eletroduto, régua, pinos e clipes, logo do Ramo Estudantil IEEE UFPR, carretel) **e os modelos paramétricos em FreeCAD (`.FCStd`), com os scripts que os geram em `cad/scripts/`**. Veja `cad/README.md`. |
 | `dados/` | CSVs dos ensaios usados no relatório (colunas: tempo em ms, referência, posição em cm, PWM em %). |
-| `docs/` | Lista de materiais ([`BOM.md`](docs/BOM.md)) e guia de montagem ([`ASSEMBLY_GUIDE.md`](docs/ASSEMBLY_GUIDE.md)). |
+| `docs/` | Lista de materiais ([`BOM.md`](docs/BOM.md)), guia de montagem ([`ASSEMBLY_GUIDE.md`](docs/ASSEMBLY_GUIDE.md)) e foto/vídeo da montagem (`media/`). |
 | `LICENSES/` | Textos integrais das licenças CERN-OHL-P v2 e CC BY 4.0. |
 
 ## Comandos do firmware (Serial Monitor, 115200 baud)

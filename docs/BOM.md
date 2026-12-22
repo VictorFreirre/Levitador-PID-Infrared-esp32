@@ -12,7 +12,7 @@
 | Sensor lid (`tampa_sensor`) | 1 | `cad/levitador/stl/tampa_sensor.stl` | Plain version; `tampa_sensor.3mf` is the same lid in 3 colors with the logo |
 | Spool (`carretel`) | 1 (2 halves) | `cad/carretel/carretel.stl` | PLA, 100% infill, halves glued with CA glue; 10.14 g |
 | Case fixing pin (`pino`) | 4 | `cad/levitador/stl/pino.stl` | Passes through the case corner columns |
-| Pin locking clip (`clipe`) | 4 | `cad/levitador/stl/clipe.stl` | Locks the pins |
+| Pin locking clip (`clipe`) | 4 | `cad/levitador/stl/clip.stl` | Locks the pins |
 | Cable duct (`eletroduto`) | 1 set | `cad/levitador/stl/eletroduto.stl` | Snap-fit segments, each at most 175 mm long |
 | Ruler 0–50 cm (optional) | 1 | `cad/levitador/stl/regua.stl` or `cad/levitador/stl/regua_a1/` | A1 version prints lying down on a 256 mm bed |
 | Student Branch logo (optional, decorative) | 1 | `cad/logo/` | IEEE UFPR Student Branch; not part of the functional design |

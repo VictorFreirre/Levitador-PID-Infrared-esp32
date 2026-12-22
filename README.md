@@ -4,6 +4,10 @@ Code and data of a course project (TE331, Electronic Instrumentation, UFPR): a 3
 
 The final control combines PID, Smith predictor, equilibrium and trajectory feedforward, overdrive and integrator reset. In closed loop, at setpoints of 15 and 33 cm (30% and 70% of the range), the steady-state error stayed below 0.31% of the range and the overshoot between 1.8% and 7.0%.
 
+![Levitator in flight](docs/media/levitador_em_voo.jpg)
+
+[Watch the video](docs/media/levitador_em_voo.mp4) of it levitating.
+
 Authors: Victor Lima Freire and Matheus Freitas dos Santos (Electrical Engineering, UFPR). The ESP32-C3 program, the simulations and the analysis scripts were developed with the aid of Claude Code (Anthropic).
 
 Versão em português: [README.pt-BR.md](README.pt-BR.md).
@@ -19,7 +23,7 @@ Versão em português: [README.pt-BR.md](README.pt-BR.md).
 | `analise/` | Python scripts to record tests over serial, generate the report metrics and figures, and the polynomial regression for sensor calibration. |
 | `cad/` | 3D models of the levitator: ready-to-print STL/3MF (blower case and its lid, nozzle, grid, sensor support and lid, cable duct, ruler, pins and clips, IEEE UFPR Student Branch logo, spool) **and the parametric FreeCAD models (`.FCStd`), with the scripts that generate them in `cad/scripts/`**. See `cad/README.md`. |
 | `dados/` | CSVs of the tests used in the report (columns: time in ms, setpoint, position in cm, PWM in %). |
-| `docs/` | Bill of materials ([`BOM.md`](docs/BOM.md)) and assembly guide ([`ASSEMBLY_GUIDE.md`](docs/ASSEMBLY_GUIDE.md)). |
+| `docs/` | Bill of materials ([`BOM.md`](docs/BOM.md)), assembly guide ([`ASSEMBLY_GUIDE.md`](docs/ASSEMBLY_GUIDE.md)) and photo/video of the assembly (`media/`). |
 | `LICENSES/` | Full texts of the CERN-OHL-P v2 and CC BY 4.0 licenses. |
 
 ## Firmware commands (Serial Monitor, 115200 baud)
