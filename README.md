@@ -15,7 +15,7 @@ Autor: Victor Lima Freire.
 | `simulacao/wokwi_v1/` | Primeira versão da simulação no Wokwi (disco e PID simples), feita antes da montagem. |
 | `simulacao/cfd/` | Geração da geometria do domínio de CFD (tubo com o carretel), resultados do SimScale e ajuste da força em função da velocidade do ar. |
 | `analise/` | Scripts em Python para gravar ensaios pela serial, gerar as métricas e as figuras do relatório, e a regressão polinomial de calibração do sensor. |
-| `cad/` | Modelos 3D prontos para imprimir (STL e 3MF): estrutura completa do levitador (case do blower, bocal, grade, suporte do sensor, eletroduto, régua, pinos), o logo do Ramo Estudantil IEEE UFPR e o carretel. Veja `cad/README.md`. |
+| `cad/` | Modelos 3D do levitador: STL/3MF prontos para imprimir (case do blower e sua tampa, bocal, grade, suporte do sensor e tampa, eletroduto, régua, pinos e clipes, logo do Ramo Estudantil IEEE UFPR, carretel) **e os modelos paramétricos em FreeCAD (`.FCStd`), com os scripts que os geram em `cad/scripts/`**. Veja `cad/README.md`. |
 | `dados/` | CSVs dos ensaios usados no relatório (colunas: tempo em ms, referência, posição em cm, PWM em %). |
 
 ## Comandos do firmware (Serial Monitor, 115200 baud)

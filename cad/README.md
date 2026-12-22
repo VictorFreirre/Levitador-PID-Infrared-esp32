@@ -2,6 +2,11 @@
 
 Todas as peças impressas do levitador, prontas para imprimir.
 
+Além dos STLs, a pasta [`scripts/`](scripts/) traz os **modelos paramétricos
+em FreeCAD** (`.FCStd`) das peças e os scripts Python que os geram — carretel,
+pino, clipe, tampa do case, bocal, corpo e grade — todos verificados contra os
+STLs originais (volume e contornos).
+
 ![Montagem completa](levitador/montagem.png)
 
 ## `levitador/stl/`: estrutura do levitador
