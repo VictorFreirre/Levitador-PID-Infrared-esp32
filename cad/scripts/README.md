@@ -26,10 +26,12 @@ medidas de verificação no console).
 | `gerar_bocal.py` | `cad/levitador/stl/bocal.FCStd` | bocal do blower: loft circular→quadrado arredondado, saída 26×26, encaixe Ø36 no case. |
 | `gerar_corpo.py` | `cad/levitador/stl/corpo.FCStd` | corpo do levitador: tubo 100×100×130, janela frontal 99,5×99,5 (z 12,15–112,15), colunas r 6,8 embutidas na parede, furo Ø16 para o bocal, base para a grade 108×108×1,6. |
 | `gerar_grade.py` | `cad/levitador/stl/grade.FCStd` | grade de proteção da janela: rebaixo 108×108×1,6 + placa 99,5×99,5×4 com 264 furos hexagonais (R 3) recortados no campo de 88×88. |
+| `gerar_suporte_sensor.py` | `cad/levitador/stl/suporte_sensor.FCStd` | suporte do sensor VL53L0X: copo Ø55,1×59,8, encaixe Ø50×20, 6 janelas com nervuras, piso com furos escalonados para M3, abertura em U e topo com rebaixos. |
 
 ## Validação
 
 Cada peça gerada foi comparada com o STL original impresso (bounding box,
 perfil de raios por nível de Z e volume). Exemplos: carretel 7731,7 mm³
 original vs 7719,6 mm³ do modelo; corpo 243598,6 vs 243610,6 mm³ (0,015%);
-grade 20586,5 vs 20585,7 mm³ (0,004%) — diferenças só de tesselação da malha.
+grade 20586,5 vs 20585,7 mm³ (0,004%); suporte_sensor 33783,1 vs 33818,2 mm³
+(0,1%) — diferenças só de tesselação da malha.
