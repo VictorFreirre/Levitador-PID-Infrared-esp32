@@ -23,7 +23,7 @@ Versão em português: [README.pt-BR.md](README.pt-BR.md).
 | `analise/` | Python scripts to record tests over serial, generate the report metrics and figures, and the polynomial regression for sensor calibration. |
 | `cad/` | 3D models of the levitator: ready-to-print STL/3MF (blower case and its lid, nozzle, grid, sensor support and lid, cable duct, ruler, pins and clips, IEEE UFPR Student Branch logo, spool) **and the parametric FreeCAD models (`.FCStd`), with the scripts that generate them in `cad/scripts/`**. See `cad/README.md`. |
 | `dados/` | CSVs of the tests used in the report (columns: time in ms, setpoint, position in cm, PWM in %). |
-| `docs/` | Bill of materials ([`BOM.md`](docs/BOM.md)), assembly guide ([`ASSEMBLY_GUIDE.md`](docs/ASSEMBLY_GUIDE.md)) and photo/video of the assembly (`media/`). |
+| `docs/` | Bill of materials ([`BOM.md`](docs/BOM.md)), assembly guide ([`ASSEMBLY_GUIDE.md`](docs/ASSEMBLY_GUIDE.md)), wiring diagram ([`wiring_diagram.svg`](docs/wiring_diagram.svg) / [PDF](docs/wiring_diagram.pdf)) and photo/video of the assembly (`media/`). |
 | `LICENSES/` | Full texts of the CERN-OHL-P v2 and CC BY 4.0 licenses. |
 
 ## Firmware commands (Serial Monitor, 115200 baud)

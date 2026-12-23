@@ -53,6 +53,10 @@ documentation: [README.pt-BR.md](../README.pt-BR.md).
 Power the blower from the 12 V / 5 A supply and the ESP32-C3 from USB;
 **join the two grounds**.
 
+![Wiring diagram](wiring_diagram.svg)
+
+*Wiring diagram — [PDF](wiring_diagram.pdf) for printing.*
+
 | From | To | Note |
 |---|---|---|
 | Blower red wire | +12 V (supply) | Via perfboard/terminals |
